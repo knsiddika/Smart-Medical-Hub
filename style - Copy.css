@@ -1,0 +1,327 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f7fb;
+    color: #243447;
+}
+
+header {
+    background: #087e8b;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+main {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.service-card {
+    background: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+.service-card h3 {
+    color: #087e8b;
+    margin-bottom: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #243447;
+    color: white;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf4f4;
+}
+
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background: white;
+    width: 380px;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px #0002;
+}
+
+.login-box h1 {
+    color: #087e8b;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    margin-bottom: 25px;
+    color: #666;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 13px;
+    background: #087e8b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background: #05616b;
+}
+
+.footer-text {
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    background: #087e8b;
+    color: white;
+    padding: 25px 15px;
+}
+
+.sidebar h2 {
+    margin-bottom: 35px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+.sidebar a:hover {
+    background: #05616b;
+}
+
+.sidebar button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 25px;
+    background: white;
+    color: #087e8b;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.main-content {
+    flex: 1;
+    padding: 35px;
+}
+
+.main-content > p {
+    margin-top: 10px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.card h3 {
+    color: #087e8b;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    font-size: 30px;
+}
+
+.section-title {
+    margin-top: 40px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 650px) {
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+}
+
+.patient-form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.patient-form input,
+.patient-form select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 100%;
+}
+
+.patient-form button {
+    padding: 12px;
+    background: #087e8b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 14px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #087e8b;
+    color: white;
+}
+
+.delete-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .patient-form {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+#doctorSearch {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#doctorForm button:hover {
+    background: #05616b;
+}
+/* Dashboard Cards Design */
+#dashboardSection .cards {
+    display: flex !important;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+#dashboardSection .card {
+    display: block !important;
+    background: white;
+    padding: 25px;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #0002;
+}
+
+#dashboardSection .card h3 {
+    color: #087e8b;
+    margin-bottom: 15px;
+}
+
+#dashboardSection .card h2 {
+    font-size: 30px;
+    color: #243447;
+}
+.card-icon {
+    font-size: 35px;
+    color: #087e8b;
+    margin-bottom: 10px;
+}

@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Medical Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Login Section -->
+    <div class="login-container" id="loginPage">
+        <div class="login-box">
+            <h1>Smart Medical Hub</h1>
+            <p>Admin Login Portal</p>
+
+            <form id="loginForm">
+                <input type="text" id="username"
+                    placeholder="Enter Username" required>
+
+                <input type="password" id="password"
+                    placeholder="Enter Password" required>
+
+                <button type="submit">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Dashboard Section -->
+    <div id="dashboardPage" class="dashboard hidden">
+
+       
+<aside class="sidebar">
+    <h2>Medical Hub</h2>
+
+    <a href="#" onclick="showSection('dashboard')">Dashboard</a>
+
+    <a href="#" onclick="showSection('patients')">Patients</a>
+
+    <a href="#" onclick="showSection('doctors')">Doctors</a>
+
+    <a href="#" onclick="showSection('appointments')">Appointments</a>
+
+    <button onclick="logout()">Logout</button>
+</aside>
+
+
+        
+
+<main class="main-content">
+
+    <!-- Dashboard Section -->
+    <section id="dashboardSection">
+        <h1>Admin Dashboard</h1>
+        <p>Welcome to Smart Medical Hub!</p>
+
+       <div class="cards">
+
+    <div class="card">
+        <div class="card-icon">👥</div>
+        <h3>Total Patients</h3>
+        <h2 id="totalPatients">0</h2>
+    </div>
+
+    <div class="card">
+        <div class="card-icon">🩺</div>
+        <h3>Total Doctors</h3>
+        <h2 id="totalDoctors">0</h2>
+    </div>
+
+    <div class="card">
+        <div class="card-icon">📅</div>
+        <h3>Appointments</h3>
+        <h2 id="totalAppointments">0</h2>
+    </div>
+
+</div>
+    </section>
+
+    <!-- Patient Section -->
+    <section id="patientsSection" class="hidden">
+        <h1>Patient Management</h1>
+
+        <form id="patientForm" class="patient-form">
+            <input type="text" id="patientName"
+                placeholder="Patient Name" required>
+
+            <input type="tel" id="patientPhone"
+                placeholder="Phone Number" required>
+
+            <input type="number" id="patientAge"
+                placeholder="Age" min="1" max="120" required>
+
+            <select id="patientGender" required>
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <button type="submit">Add Patient</button>
+        </form>
+
+        <h2 class="section-title">Patient List</h2>
+     <input
+    type="text"
+    id="patientSearch"
+    placeholder="Search Patient by Name">
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Phone</th>
+                        <th>Age</th>
+                        <th>Gender</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="patientList"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Doctor Section -->
+    
+
+<section id="doctorsSection" class="hidden">
+
+    <h1>Doctor Management</h1>
+    <p>Add and manage doctors.</p>
+
+    <h2 class="section-title">Add New Doctor</h2>
+
+    <form id="doctorForm" class="patient-form">
+
+        <input type="text" id="doctorName"
+            placeholder="Doctor Name" required>
+
+        <select id="doctorSpecialty" required>
+            <option value="">Select Specialization</option>
+            <option value="Cardiology">Cardiology</option>
+            <option value="Neurology">Neurology</option>
+            <option value="Medicine">Medicine</option>
+            <option value="Dermatology">Dermatology</option>
+            <option value="Pediatrics">Pediatrics</option>
+        </select>
+
+        <input type="tel" id="doctorPhone"
+            placeholder="Phone Number" required>
+
+        <input type="text" id="doctorTime"
+            placeholder="Available Time" required>
+
+        <button type="submit">Add Doctor</button>
+
+    </form>
+
+    <h2 class="section-title">Doctor List</h2>
+
+    <input type="text" id="doctorSearch"
+        placeholder="Search Doctor Name">
+
+    <div class="table-container">
+        <table>
+        <thead>
+    <tr>
+        <th>Doctor Name</th>
+        <th>Specialization</th>
+        <th>Phone</th>
+        <th>Available Time</th>
+        <th>Action</th>
+    </tr>
+</thead>
+
+            <tbody id="doctorList"></tbody>
+        </table>
+    </div>
+
+</section>
+
+
+<!-- Appointment Section -->
+
+<section id="appointmentsSection" class="hidden">
+
+    <h1>Appointment Management</h1>
+    <p>Book and manage appointments.</p>
+
+    <h2 class="section-title">Book New Appointment</h2>
+
+    <form id="appointmentForm" class="patient-form">
+
+        <select id="appointmentPatient" required>
+            <option value="">Select Patient</option>
+        </select>
+
+        <select id="appointmentDoctor" required>
+            <option value="">Select Doctor</option>
+        </select>
+
+        <input type="date" id="appointmentDate" required>
+
+        <input type="time" id="appointmentTime" required>
+
+        <button type="submit">Book Appointment</button>
+
+    </form>
+
+    <h2 class="section-title">Appointment List</h2>
+
+    <div class="table-container">
+        <table>
+           <thead>
+    <tr>
+        <th>Serial No.</th>
+        <th>Patient</th>
+        <th>Doctor</th>
+        <th>Date</th>
+        <th>Time</th>
+        <th>Action</th>
+    </tr>
+</thead>
+
+            <tbody id="appointmentList"></tbody>
+        </table>
+    </div>
+
+</section>
+
+
+
+</main>
+
+
+
+       
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
